@@ -4,8 +4,13 @@
   "version": "v1.0.0",
   "commit_sha": "fdc2695c66b8807e7b1571d08097a99cf1fde41b",
   "url": "https://github.com/cirruslabs/swiftlint-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/cirruslabs/swiftlint-action/v1.0.0/sha256-8992459f6986bd75b94a27c1d6ea337bad17ad9e72d2e5b01009e4f59fe42ca2.tar.gz",
+    "sha256": "8992459f6986bd75b94a27c1d6ea337bad17ad9e72d2e5b01009e4f59fe42ca2",
+    "size_bytes": 544538
+  }
 }
